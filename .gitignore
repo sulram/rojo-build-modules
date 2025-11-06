@@ -1,0 +1,9 @@
+# Project place file
+/amazonguardians-game.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# VSCode settings (MCP configuration)
+.vscode/

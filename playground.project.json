@@ -1,0 +1,85 @@
+{
+  "name": "my-modular-game",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "modules": {
+        "$className": "Folder",
+        "sound": {
+          "$className": "Folder",
+          "shared": {
+            "$path": "src/modules/sound/shared"
+          }
+        },
+        "sprint": {
+          "$className": "Folder",
+          "shared": {
+            "$path": "src/modules/sprint/shared"
+          }
+        }
+      },
+      "utils": {
+        "$path": "src/shared/utils"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Bootstrap": {
+        "$path": "src/server/Bootstrap.server.lua"
+      },
+      "modules": {
+        "$className": "Folder",
+        "sound": {
+          "$className": "Folder",
+          "server": {
+            "$path": "src/modules/sound/server"
+          }
+        }
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Bootstrap": {
+          "$path": "src/client/Bootstrap.client.lua"
+        },
+        "modules": {
+          "$className": "Folder",
+          "doublejump": {
+            "$className": "Folder",
+            "client": {
+              "$path": "src/modules/doublejump/client"
+            }
+          },
+          "sound": {
+            "$className": "Folder",
+            "client": {
+              "$path": "src/modules/sound/client"
+            }
+          },
+          "sprint": {
+            "$className": "Folder",
+            "client": {
+              "$path": "src/modules/sprint/client"
+            }
+          }
+        }
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true
+      }
+    }
+  }
+}
